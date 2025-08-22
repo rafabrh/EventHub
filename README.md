@@ -1,4 +1,4 @@
-EventHub Console — Projeto Acadêmico ]
+EventHub Console — Projeto Acadêmico
 
 Este repositório contém um **projeto acadêmico em Java 17 com Spring Boot 3**, desenvolvido para fins de estudo e prática de conceitos fundamentais de programação orientada a objetos, arquitetura em camadas e boas práticas de desenvolvimento.  
 
